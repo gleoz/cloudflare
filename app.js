@@ -3,7 +3,7 @@
    app.js (Fully Unified & Synchronized Edition)
 ========================================================= */
 
-const API_URL = "https://cloudflarelab-api.wincapz20.workers.dev/";
+const API_URL = "https://odd-dawn-1a72.gelogelosantosgelo.workers.dev/";
 
 const state = {
   totalRequests: 0,
